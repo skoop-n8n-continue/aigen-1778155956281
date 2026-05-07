@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bubble Shooter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="ui-layer">
+            <div id="header">
+                <div id="score-display">Score: <span id="score">0</span></div>
+                <div id="level-display">Level: <span id="level">1</span></div>
+            </div>
+            <div id="message-overlay" class="hidden">
+                <h1 id="message-title">Game Over</h1>
+                <p id="message-text">Your score: 0</p>
+                <button id="restart-btn">Play Again</button>
+            </div>
+        </div>
+        <canvas id="game-canvas"></canvas>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
